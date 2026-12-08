@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
 <title>Adv. Ankit Pathania | Advocate, District &amp; Sessions Courts, Mandi</title>
 <meta name="claude:search" content="Website of Adv. Ankit Pathania, an advocate at the District and Sessions Courts, Mandi, Himachal Pradesh. Shows a disclaimer first, then his background, illustrated practice areas, legal articles and contact options. Green and white flat forest design with pine trees and a slide-out menu. Similar to a law firm blog site.">
 <meta name="description" content="Adv. Ankit Pathania, advocate at the District & Sessions Courts, Mandi, Himachal Pradesh. Civil, criminal, revenue, consumer, matrimonial, RTI and cheque bounce matters, with legal articles.">
@@ -12,8 +13,6 @@
 <style>
 :root{--bg:#F3F8F4;--surface:#FFFFFF;--ink:#10231A;--muted:#4B6256;--deep:#0F3325;--deep-ink:#F1F8F3;--acc:#2A7A4B;--accd:#8FD19E;--line:#D2E2D7;--t1:#1B5A3C;--t2:#0B261B;--mint:#E4F1E8;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#09150F;--surface:#10221A;--ink:#E6F1EA;--muted:#9DB5A6;--deep:#06100B;--deep-ink:#E6F1EA;--acc:#8FD19E;--line:#21392C;--t1:#123D29;--t2:#07160F;--mint:#0D1C15;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#09150F;--surface:#10221A;--ink:#E6F1EA;--muted:#9DB5A6;--deep:#06100B;--deep-ink:#E6F1EA;--acc:#8FD19E;--line:#21392C;--t1:#123D29;--t2:#07160F;--mint:#0D1C15;color-scheme:dark}
 html{scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Figtree,system-ui,sans-serif}
@@ -41,6 +40,16 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .hero .lead{max-width:50ch;margin:26px 0 34px;font-size:19px;opacity:.9;animation:rise .9s .15s cubic-bezier(.2,.7,.2,1) both}
 .hero .acts{animation:rise .9s .3s cubic-bezier(.2,.7,.2,1) both}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}}
+#menu .chips{max-width:1080px;margin:0 auto;padding:10px 24px;display:flex;flex-wrap:wrap;gap:8px}
+#menu .chips a{border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:5px 14px;font-size:14px;text-decoration:none}
+.hw{display:grid;grid-template-columns:1.3fr minmax(260px,380px);gap:48px;align-items:center}
+.portrait{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.25);animation:rise .9s .2s cubic-bezier(.2,.7,.2,1) both}
+.portrait .pic{aspect-ratio:1}
+.portrait .pic svg{width:62%}
+.portrait .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}
+.pcap{padding:14px 18px;display:grid}
+.pcap strong{font:600 20px Newsreader,Georgia,serif}
+.pcap span{color:var(--muted);font-size:15px}
 .sun{position:absolute;right:9%;top:70px;width:clamp(90px,14vw,170px);aspect-ratio:1;border-radius:50%;background:#CFEBD6;opacity:.16}
 #forest{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:260px;z-index:1}
 .tr{transform-box:fill-box;transform-origin:50% 100%;animation:grow 1s cubic-bezier(.2,.8,.2,1) both}
@@ -115,13 +124,13 @@ dialog[open]{animation:pop .35s cubic-bezier(.2,.8,.2,1)}
 #menu .top{display:flex;justify-content:space-between;align-items:center;max-width:1080px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) 24px 0}
 #menu .x{background:none;border:1.5px solid currentColor;color:inherit;border-radius:999px;padding:8px 18px;font:600 15px Figtree,sans-serif;cursor:pointer}
 #menu nav{max-width:1080px;margin:0 auto;padding:18px 24px;display:grid}
-#menu nav a{font:600 clamp(32px,6vw,54px) Newsreader,Georgia,serif;text-decoration:none;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.14);opacity:0;animation:rise .55s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*55ms + 120ms);transition:padding-left .25s,color .25s}
+#menu nav a{font:600 clamp(32px,6vw,54px) Newsreader,Georgia,serif;text-decoration:none;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.14);animation:rise .55s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--i)*55ms + 120ms);transition:padding-left .25s,color .25s}
 #menu nav a:hover{padding-left:14px;color:var(--accd)}
 #menu .quick{max-width:1080px;margin:0 auto;padding:10px 24px 40px}
-.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;display:grid;gap:12px}
-.fab a{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.28);transition:transform .2s;position:relative}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;display:flex;flex-direction:column;align-items:center;gap:12px}
+.fab a{flex:none;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.28);transition:transform .2s;position:relative}
 .fab a:hover{transform:scale(1.08)}
-.fab .wa{background:#25D366}
+.fab .wa{background:#25D366;border:2px solid #fff}
 .fab .wa::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:ping 2.2s ease-out infinite}
 @keyframes ping{to{transform:scale(1.55);opacity:0}}
 .fab .ph{background:var(--deep);border:2px solid var(--accd)}
@@ -134,6 +143,8 @@ dialog[open]{animation:pop .35s cubic-bezier(.2,.8,.2,1)}
 .js .rv.in{opacity:1;transform:none}
 @media (max-width:760px){
 .about,.cgrid{grid-template-columns:1fr;gap:28px}
+.hw{grid-template-columns:1fr;gap:32px}
+.portrait{max-width:340px}
 .about h2{position:static}
 .hero .wrap{padding-top:52px;padding-bottom:190px}
 .btn.line{margin:10px 0 0}
@@ -150,11 +161,14 @@ section{padding:60px 0}
 <main id="top">
 <div class="hero">
 <div class="sun" aria-hidden="true"></div>
-<div class="wrap">
+<div class="wrap hw">
+<div class="ht">
 <p class="role">Advocate | District &amp; Sessions Courts, Mandi, Himachal Pradesh</p>
 <h1>Adv. Ankit Pathania</h1>
 <p class="lead">Legal practice, litigation and consultation. Careful work on civil, criminal, revenue, consumer and family matters.</p>
 <div class="acts"><a class="btn w" href="#contact">Request a consultation</a><a class="btn line" href="#practice">View practice areas</a></div>
+</div>
+<div class="portrait"><div class="pic"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="76" r="34" fill="#fff" opacity=".92"/><path d="M34 192c0-38 29-62 66-62s66 24 66 62z" fill="#fff" opacity=".92"/></svg></div><div class="pcap"><strong>Adv. Ankit Pathania</strong><span>Advocate, District &amp; Sessions Courts, Mandi</span></div></div>
 </div>
 <svg id="forest" viewBox="0 0 1200 260" preserveAspectRatio="none" aria-hidden="true">
 <defs><symbol id="p" viewBox="0 0 40 100"><path d="M20 0l15 32H5zM20 22l18 36H2zM20 44l20 38H0z"/><rect x="17" y="82" width="6" height="18"/></symbol></defs>
@@ -211,7 +225,7 @@ section{padding:60px 0}
 <p><small>Working days</small>Monday to Saturday</p>
 <div class="quick"><a class="btn w" href="https://wa.me/919418553856" rel="noopener">Chat on WhatsApp</a><a class="btn line" href="tel:+919418553856">Call now</a></div>
 </div>
-<div class="loc rv" style="--d:120ms">
+<div class="loc rv" id="location" style="--d:120ms">
 <svg viewBox="0 0 64 64" fill="none" stroke="#8FD19E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 58S12 38 12 25a20 20 0 0 1 40 0c0 13-20 33-20 33z"/><circle cx="32" cy="25" r="7"/></svg>
 <h3>Find the chambers</h3>
 <p>District &amp; Sessions Courts, Mandi, Himachal Pradesh. Open the location in Google Maps for directions.</p>
@@ -234,8 +248,9 @@ section{padding:60px 0}
 <dialog id="menu" aria-label="Menu">
 <div class="top"><strong style="font:700 21px Newsreader,Georgia,serif">Ankit Pathania</strong><button class="x" id="mx">Close</button></div>
 <nav aria-label="Site menu">
-<a style="--i:0" href="#top">Home</a><a style="--i:1" href="#about">About</a><a style="--i:2" href="#education">Education</a><a style="--i:3" href="#practice">Practice areas</a><a style="--i:4" href="#courts">Court practice</a><a style="--i:5" href="#articles">Articles and blog</a><a style="--i:6" href="#contact">Contact</a>
+<a style="--i:0" href="#top">Home</a><a style="--i:1" href="#about">About the advocate</a><a style="--i:2" href="#education">Education</a><a style="--i:3" href="#practice">Areas of practice</a><a style="--i:4" href="#courts">Court practice</a><a style="--i:5" href="#articles">Articles and blog</a><a style="--i:6" href="#location">Location</a><a style="--i:7" href="#contact">Contact</a>
 </nav>
+<div class="chips"><a href="#practice">Civil</a><a href="#practice">Criminal</a><a href="#practice">Revenue</a><a href="#practice">Consumer</a><a href="#practice">Matrimonial</a><a href="#practice">RTI</a><a href="#practice">Cheque bounce</a></div>
 <div class="quick"><a class="btn w" href="https://wa.me/919418553856" rel="noopener">WhatsApp</a><a class="btn line" href="tel:+919418553856">Call</a></div>
 </dialog>
 
